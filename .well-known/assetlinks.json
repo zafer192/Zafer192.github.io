@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.cakirksk.kelimeharikalari",
+    "sha256_cert_fingerprints": ["4B:EA:4A:70:E8:83:55:20:5C:62:B1:E8:82:7A:97:35:AF:3E:8D:D5:84:C4:EE:C6:69:45:7E:41:00:BC:D7:64"]
+  }
+}]
