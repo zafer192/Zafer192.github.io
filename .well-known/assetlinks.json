@@ -4,8 +4,9 @@
     "namespace": "android_app",
     "package_name": "com.cakirksk.kelimeharikalari",
     "sha256_cert_fingerprints": [
-      "4B:EA:4A:70:E8:83:55:20:5C:62:B1:E8:82:7A:97:35:AF:3E:8D:D5:84:C4:EE:C6:69:45:7E:41:00:BC:D7:64",
-      "1C:3B:B6:63:E7:FC:B5:0C:B8:79:8E:C1:EB:D1:88:6E:38:34:13:1B:F6:EF:CA:CB:BC:D0:F7:BA:8A:D4:06:17"
+      "1C:3B:B6:63:E7:FC:B5:0C:B8:79:8E:C1:EB:D1:88:6E:38:34:13:1B:F6:EF:CA:CB:BC:D0:F7:BA:8A:D4:06:17",
+      "72:36:DA:3E:F0:2A:94:E2:A9:62:A2:05:3C:28:FB:18:90:8D:61:0C:EA:F6:57:91:C9:44:EA:D1:B3:45:A3:32",
+      "4B:EA:4A:70:E8:83:55:20:5C:62:B1:E8:82:7A:97:35:AF:3E:8D:D5:84:C4:EE:C6:69:45:7E:41:00:BC:D7:64"
     ]
   }
 }]
